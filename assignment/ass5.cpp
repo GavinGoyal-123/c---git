@@ -2,5 +2,5 @@
 using namespace std;
 int main(){
     cout<<"enter a day: ";
-    cin>>
+    return 0;
 }
